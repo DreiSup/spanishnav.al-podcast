@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "caveman",
   "titulo_es": "Para un cavernícola, casi nada es un recurso",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Para un cavernícola, casi nada es un recurso",
-    "descripcion": "",
+    "descripcion": "Episodio 129 de la traducción al español del podcast de Naval Ravikant.\nPara un cavernícola, casi nada es un recurso: Hubo un tiempo en que el carbón no era un recurso.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=JaaDX_KUVUE\n▶ Transcripción original en inglés: https://nav.al/caveman\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/caveman\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=JaaDX_KUVUE"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Episodio 129. Sin notas del editor. Título y título de sección definitivos, que se copian tal cual a los titulos_seccion de la recopilación 130: Para un cavernícola, casi nada es un recurso / Hubo un tiempo en que el carbón no era un recurso. Artefactos del inglés: comillas tipográficas, un punto y coma y una raya en el original («To a caveman very few things are resources—just a few edible plants...» y «developing engines and rockets—all of these»), que no se trasladan. Las citas en estilo directo van en estilo indirecto y sin comillas: lo que pensó Brett sobre la gente de ITV, la pregunta de Naval al inversor y el «Actually we have enough shoes» de alguien que decide. «in the U.K.» se integra en la cadena británica ITV, como fija el brief. Se conserva la anáfora de Naval: necesitábamos zapatillas más elásticas, necesitábamos zapatillas más resistentes... En todo el episodio, «shoes» es zapatillas, para que la anáfora se mantenga, y «sneakers» es zapatillas deportivas. Las cuatro menciones de podríamos ir conservan la repetición del original (We could go, cuatro veces). Nombres que hay que escuchar antes de sintetizar: ITV y Amazon. ITV es una sigla: si el TTS la deletrea mal, se escribe una cadena de televisión británica y el nombre queda aquí en notas. Validador OK; el único aviso es el de hablante no habitual Brett, que es el esperado. Cero avisos del normalizador. Cobertura total 1,03, sin bloques fuera de rango. Frases de 8 a 31 palabras.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Episodio 129. Sin notas del editor. Título y título de sección definitivos, que se copian tal cual a los titulos_seccion de la recopilación 130: Para un cavernícola, casi nada es un recurso / Hubo un tiempo en que el carbón no era un recurso. Artefactos del inglés: comillas tipográficas, un punto y coma y una raya en el original («To a caveman very few things are resources—just a few edible plants...» y «developing engines and rockets—all of these»), que no se trasladan. Las citas en estilo directo van en estilo indirecto y sin comillas: lo que pensó Brett sobre la gente de ITV, la pregunta de Naval al inversor y el «Actually we have enough shoes» de alguien que decide. «in the U.K.» se integra en la cadena británica ITV, como fija el brief. Se conserva la anáfora de Naval: necesitábamos zapatillas más elásticas, necesitábamos zapatillas más resistentes... En todo el episodio, «shoes» es zapatillas, para que la anáfora se mantenga, y «sneakers» es zapatillas deportivas. Las cuatro menciones de podríamos ir conservan la repetición del original (We could go, cuatro veces). Nombres que hay que escuchar antes de sintetizar: ITV y Amazon. ITV es una sigla: si el TTS la deletrea mal, se escribe una cadena de televisión británica y el nombre queda aquí en notas. Validador OK; el único aviso es el de hablante no habitual Brett, que es el esperado. Cero avisos del normalizador. Cobertura total 1,03, sin bloques fuera de rango. Frases de 8 a 31 palabras.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.",
+  "publicacion": {
+    "fecha": "2027-03-13",
+    "audio_url": "https://audio.spanishnav.al/2021/129-caveman.mp3",
+    "feed_guid": "spanishnav.al/2021/caveman",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }

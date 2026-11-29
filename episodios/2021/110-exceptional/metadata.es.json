@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "exceptional",
   "titulo_es": "Los humanos somos excepcionales",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Los humanos somos excepcionales",
-    "descripcion": "",
+    "descripcion": "Episodio 110 de la traducción al español del podcast de Naval Ravikant.\nLos humanos somos excepcionales: Los humanos no somos solo una forma de bacteria que ha invadido el planeta.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=is-_M3UFMEQ\n▶ Transcripción original en inglés: https://nav.al/exceptional\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/exceptional\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=is-_M3UFMEQ"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Sin notas del editor ni artefactos del copiado. La cita en estilo directo de la ciencia («Actually, humans are nothing special. You're just one little planet…») va en estilo indirecto, partida en dos frases: «para decirnos que, en realidad, no tenemos nada de especial» y «Nos dijo que solo somos un planeta pequeñito…». El «you» genérico de la cita pasa a «somos» para que la frase se entienda sola. «Kepler planets» se traduce «planetas de Kepler», que son los exoplanetas que detectó el telescopio Kepler. Si se quiere más claridad, la alternativa es «planetas como los que ha detectado el telescopio Kepler». «All bets are off and who knows?» se traduce «ya no hay nada seguro, y cualquiera sabe lo que puede pasar». «You still wouldn't know that you're not in a simulation» se traduce «seguirías sin saber si estás en una simulación», para no dar a entender que no lo estás. «Non-Bayesian reasoners» se traduce «razonadores no bayesianos». Términos fijos del brief: explicadores universales, conjeturas, refutaciones, corrección de errores, los medios para corregir errores, evolución memética y startups. Nombres que hay que escuchar en el TTS: Kepler, bayesianos y metapatrón. Revisión independiente: nueve retoques de calcos, tiempos verbales y una frase corta suelta. Cobertura 1,07, sin bloques fuera de rango.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Sin notas del editor ni artefactos del copiado. La cita en estilo directo de la ciencia («Actually, humans are nothing special. You're just one little planet…») va en estilo indirecto, partida en dos frases: «para decirnos que, en realidad, no tenemos nada de especial» y «Nos dijo que solo somos un planeta pequeñito…». El «you» genérico de la cita pasa a «somos» para que la frase se entienda sola. «Kepler planets» se traduce «planetas de Kepler», que son los exoplanetas que detectó el telescopio Kepler. Si se quiere más claridad, la alternativa es «planetas como los que ha detectado el telescopio Kepler». «All bets are off and who knows?» se traduce «ya no hay nada seguro, y cualquiera sabe lo que puede pasar». «You still wouldn't know that you're not in a simulation» se traduce «seguirías sin saber si estás en una simulación», para no dar a entender que no lo estás. «Non-Bayesian reasoners» se traduce «razonadores no bayesianos». Términos fijos del brief: explicadores universales, conjeturas, refutaciones, corrección de errores, los medios para corregir errores, evolución memética y startups. Nombres que hay que escuchar en el TTS: Kepler, bayesianos y metapatrón. Revisión independiente: nueve retoques de calcos, tiempos verbales y una frase corta suelta. Cobertura 1,07, sin bloques fuera de rango.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.",
+  "publicacion": {
+    "fecha": "2027-02-22",
+    "audio_url": "https://audio.spanishnav.al/2021/110-exceptional.mp3",
+    "feed_guid": "spanishnav.al/2021/exceptional",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }

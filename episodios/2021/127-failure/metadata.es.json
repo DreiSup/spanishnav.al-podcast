@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "failure",
   "titulo_es": "Los grupos nunca admiten el fracaso",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Los grupos nunca admiten el fracaso",
-    "descripcion": "",
+    "descripcion": "Episodio 127 de la traducción al español del podcast de Naval Ravikant.\nLos grupos nunca admiten el fracaso: En su lugar, se produce un cisma.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=GG-TlyniPMM\n▶ Transcripción original en inglés: https://nav.al/failure\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/failure\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=GG-TlyniPMM"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). 127 Los grupos nunca admiten el fracaso. Sin notas del editor. Ratio 1,10, ningún bloque fuera de rango. El subtítulo You get a schism instead es media frase en inglés y se completa como En su lugar, se produce un cisma, que es la fórmula del brief. We thought A, but the answer's actually B se resuelve sin letras sueltas según D10: pensaban una cosa, pero que en realidad la respuesta era otra. ETH se dice Ethereum. Las citas We were repressed, We made a mistake, We should have smart contracts y We should have been immutable van en estilo indirecto. Mythology se traduce como el mito. Begging bowl se traduce con la frase hecha pasar el platillo. Términos: retroalimentación, el mundo cripto, las monedas se bifurcan, contratos inteligentes, empresa o entidad con ánimo y sin ánimo de lucro, utilidad marginal decreciente, rendimientos decrecientes. Nombres que hay que escuchar en el TTS: Bitcoin y Ethereum.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.\n\nTÉRMINOS DE LA SERIE VITALIK (decisión del autor, 7-nov; GLOSARIO, sección Vitalik): b01: contratos inteligentes pasa a smart contracts, igual que en el 130, b31."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). 127 Los grupos nunca admiten el fracaso. Sin notas del editor. Ratio 1,10, ningún bloque fuera de rango. El subtítulo You get a schism instead es media frase en inglés y se completa como En su lugar, se produce un cisma, que es la fórmula del brief. We thought A, but the answer's actually B se resuelve sin letras sueltas según D10: pensaban una cosa, pero que en realidad la respuesta era otra. ETH se dice Ethereum. Las citas We were repressed, We made a mistake, We should have smart contracts y We should have been immutable van en estilo indirecto. Mythology se traduce como el mito. Begging bowl se traduce con la frase hecha pasar el platillo. Términos: retroalimentación, el mundo cripto, las monedas se bifurcan, contratos inteligentes, empresa o entidad con ánimo y sin ánimo de lucro, utilidad marginal decreciente, rendimientos decrecientes. Nombres que hay que escuchar en el TTS: Bitcoin y Ethereum.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.\n\nTÉRMINOS DE LA SERIE VITALIK (decisión del autor, 7-nov; GLOSARIO, sección Vitalik): b01: contratos inteligentes pasa a smart contracts, igual que en el 130, b31.",
+  "publicacion": {
+    "fecha": "2027-03-11",
+    "audio_url": "https://audio.spanishnav.al/2021/127-failure.mp3",
+    "feed_guid": "spanishnav.al/2021/failure",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }

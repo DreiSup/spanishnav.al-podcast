@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "mind-blowing",
   "titulo_es": "Lo alucinante es que nada puede alucinarnos",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Lo alucinante es que nada puede alucinarnos",
-    "descripcion": "",
+    "descripcion": "Episodio 113 de la traducción al español del podcast de Naval Ravikant.\nLo alucinante es que nada puede alucinarnos: Los humanos podemos entender cualquier idea con el tiempo y el esfuerzo suficientes.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=D6XbUnQPoAo\n▶ Transcripción original en inglés: https://nav.al/mind-blowing\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/mind-blowing\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=D6XbUnQPoAo"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Título según D4 del brief: Lo alucinante es que nada puede alucinarnos; dentro del texto, lo alucinante es que nada puede alucinarte. Las citas en estilo directo del inglés (los de mentalidad científica, Dios está ahí fuera, la metafísica de Dios, Oh yeah, if we encounter aliens) se pasan a estilo indirecto, sin comillas. El OK de Naval se vuelve un bueno. «every human species is like bacteria» parece un desliz del habla o del copiado (la idea es que toda especie, incluida la humana, se comporta como las bacterias); se traduce así por el sentido. «rote sci-fi» se traduce como la ciencia ficción más trillada. La imagen «light up the dark matter, the dark energy, the unused resources» se reparte en dos frases: iluminar la materia oscura y la energía oscura, y aprovechar los recursos sin usar del universo. «capable of maximal understanding» se traduce capaces de entender todo lo que se puede entender. Obra citada: Guía del autoestopista galáctico (Anagrama); los vogones y la vía de circunvalación hiperespacial según el brief. Términos fijos: hipótesis del bosque oscuro, hipótesis de la simulación, explicadores universales, maltusiana. Escuchar en el TTS: vogones, maltusiana. Hablante Brett sin apellido, copiado exacto del inglés (el validador avisa de hablante no habitual: es esperado en esta serie). Revisado: ningún bloque fuera de rango (ratio global 1,12), frase más larga de 33 palabras.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Título según D4 del brief: Lo alucinante es que nada puede alucinarnos; dentro del texto, lo alucinante es que nada puede alucinarte. Las citas en estilo directo del inglés (los de mentalidad científica, Dios está ahí fuera, la metafísica de Dios, Oh yeah, if we encounter aliens) se pasan a estilo indirecto, sin comillas. El OK de Naval se vuelve un bueno. «every human species is like bacteria» parece un desliz del habla o del copiado (la idea es que toda especie, incluida la humana, se comporta como las bacterias); se traduce así por el sentido. «rote sci-fi» se traduce como la ciencia ficción más trillada. La imagen «light up the dark matter, the dark energy, the unused resources» se reparte en dos frases: iluminar la materia oscura y la energía oscura, y aprovechar los recursos sin usar del universo. «capable of maximal understanding» se traduce capaces de entender todo lo que se puede entender. Obra citada: Guía del autoestopista galáctico (Anagrama); los vogones y la vía de circunvalación hiperespacial según el brief. Términos fijos: hipótesis del bosque oscuro, hipótesis de la simulación, explicadores universales, maltusiana. Escuchar en el TTS: vogones, maltusiana. Hablante Brett sin apellido, copiado exacto del inglés (el validador avisa de hablante no habitual: es esperado en esta serie). Revisado: ningún bloque fuera de rango (ratio global 1,12), frase más larga de 33 palabras.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.",
+  "publicacion": {
+    "fecha": "2027-02-25",
+    "audio_url": "https://audio.spanishnav.al/2021/113-mind-blowing.mp3",
+    "feed_guid": "spanishnav.al/2021/mind-blowing",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }

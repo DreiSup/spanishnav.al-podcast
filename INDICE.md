@@ -2,7 +2,7 @@
 
 <!-- Generado por scripts/indice.py. No editar a mano. -->
 
-**162** episodios · **18** publicados · **105** escuchados por el autor (**0** para revisar) · **0** sin empezar
+**162** episodios · **18** publicados · **130** escuchados por el autor (**0** para revisar) · **0** sin empezar
 
 ## 2026
 
@@ -99,31 +99,31 @@
 | 103 | [103-pessimism](episodios/2021/103-pessimism) | El pesimismo parece una postura intelectualmente seria | 🟣 montaje | ✅ 2026-11-27 | — | — |
 | 104 | [104-optimism](episodios/2021/104-optimism) | El optimismo racional es la salida | 🟣 montaje | ✅ 2026-11-27 | — | — |
 | 105 | [105-infinity](episodios/2021/105-infinity) | El comienzo del infinito, parte 1 | 🟣 montaje | ✅ 2026-11-27 | — | — |
-| 106 | [106-theory](episodios/2021/106-theory) | Con una buena teoría del conocimiento, puedes decidir qué más es verdad | 🔵 generando TTS | — | — | — |
-| 107 | [107-justified](episodios/2021/107-justified) | Ninguna verdad puede justificarse | 🔵 generando TTS | — | — | — |
-| 108 | [108-gravity](episodios/2021/108-gravity) | No puede haber una teoría definitiva de la gravedad | 🔵 generando TTS | — | — | — |
-| 109 | [109-evolution](episodios/2021/109-evolution) | La evolución genética fue el preludio de la evolución memética | 🔵 generando TTS | — | — | — |
-| 110 | [110-exceptional](episodios/2021/110-exceptional) | Los humanos somos excepcionales | 🔵 generando TTS | — | — | — |
-| 111 | [111-species](episodios/2021/111-species) | Somos cualitativamente distintos de las demás especies | 🔵 generando TTS | — | — | — |
-| 112 | [112-agi](episodios/2021/112-agi) | Más potencia de cálculo no produce una inteligencia artificial general | 🔵 generando TTS | — | — | — |
-| 113 | [113-mind-blowing](episodios/2021/113-mind-blowing) | Lo alucinante es que nada puede alucinarnos | 🔵 generando TTS | — | — | — |
-| 114 | [114-aliens](episodios/2021/114-aliens) | ¿Dónde están los extraterrestres? | 🔵 generando TTS | — | — | — |
-| 115 | [115-intelligent](episodios/2021/115-intelligent) | Las especies inteligentes solo han surgido una vez en la Tierra | 🔵 generando TTS | — | — | — |
-| 116 | [116-existence](episodios/2021/116-existence) | La probabilidad de que existamos es infinitesimal | 🔵 generando TTS | — | — | — |
-| 117 | [117-program](episodios/2021/117-program) | Si no puedes programarlo, no lo has entendido | 🔵 generando TTS | — | — | — |
-| 118 | [118-far-away](episodios/2021/118-far-away) | Quizá los extraterrestres simplemente estén demasiado lejos | 🔵 generando TTS | — | — | — |
-| 119 | [119-resources](episodios/2021/119-resources) | Los extraterrestres vendrían por el conocimiento, no por los recursos | 🔵 generando TTS | — | — | — |
-| 120 | [120-ideas](episodios/2021/120-ideas) | Las ideas son el nuevo petróleo | 🔵 generando TTS | — | — | — |
-| 121 | [121-einstein](episodios/2021/121-einstein) | Un Einstein vale más que una legión de doctores autómatas | 🔵 generando TTS | — | — | — |
-| 122 | [122-credibility](episodios/2021/122-credibility) | No te fíes de los sellos de credibilidad | 🔵 generando TTS | — | — | — |
-| 123 | [123-decentralization](episodios/2021/123-decentralization) | La innovación necesita descentralización y una frontera | 🔵 generando TTS | — | — | — |
-| 124 | [124-compromise](episodios/2021/124-compromise) | La miseria del término medio | 🔵 generando TTS | — | — | — |
-| 125 | [125-feedback](episodios/2021/125-feedback) | Los mercados libres dan la mejor retroalimentación | 🔵 generando TTS | — | — | — |
-| 126 | [126-social](episodios/2021/126-social) | Hacer algo social destruye su verdad | 🔵 generando TTS | — | — | — |
-| 127 | [127-failure](episodios/2021/127-failure) | Los grupos nunca admiten el fracaso | 🔵 generando TTS | — | — | — |
-| 128 | [128-infinite-resources](episodios/2021/128-infinite-resources) | El conocimiento hace infinita la existencia de recursos | 🔵 generando TTS | — | — | — |
-| 129 | [129-caveman](episodios/2021/129-caveman) | Para un cavernícola, casi nada es un recurso | 🔵 generando TTS | — | — | — |
-| 130 | [130-infinity-2](episodios/2021/130-infinity-2) | El comienzo del infinito, parte 2 | 🔵 generando TTS | — | — | — |
+| 106 | [106-theory](episodios/2021/106-theory) | Con una buena teoría del conocimiento, puedes decidir qué más es verdad | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 107 | [107-justified](episodios/2021/107-justified) | Ninguna verdad puede justificarse | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 108 | [108-gravity](episodios/2021/108-gravity) | No puede haber una teoría definitiva de la gravedad | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 109 | [109-evolution](episodios/2021/109-evolution) | La evolución genética fue el preludio de la evolución memética | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 110 | [110-exceptional](episodios/2021/110-exceptional) | Los humanos somos excepcionales | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 111 | [111-species](episodios/2021/111-species) | Somos cualitativamente distintos de las demás especies | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 112 | [112-agi](episodios/2021/112-agi) | Más potencia de cálculo no produce una inteligencia artificial general | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 113 | [113-mind-blowing](episodios/2021/113-mind-blowing) | Lo alucinante es que nada puede alucinarnos | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 114 | [114-aliens](episodios/2021/114-aliens) | ¿Dónde están los extraterrestres? | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 115 | [115-intelligent](episodios/2021/115-intelligent) | Las especies inteligentes solo han surgido una vez en la Tierra | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 116 | [116-existence](episodios/2021/116-existence) | La probabilidad de que existamos es infinitesimal | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 117 | [117-program](episodios/2021/117-program) | Si no puedes programarlo, no lo has entendido | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 118 | [118-far-away](episodios/2021/118-far-away) | Quizá los extraterrestres simplemente estén demasiado lejos | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 119 | [119-resources](episodios/2021/119-resources) | Los extraterrestres vendrían por el conocimiento, no por los recursos | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 120 | [120-ideas](episodios/2021/120-ideas) | Las ideas son el nuevo petróleo | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 121 | [121-einstein](episodios/2021/121-einstein) | Un Einstein vale más que una legión de doctores autómatas | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 122 | [122-credibility](episodios/2021/122-credibility) | No te fíes de los sellos de credibilidad | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 123 | [123-decentralization](episodios/2021/123-decentralization) | La innovación necesita descentralización y una frontera | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 124 | [124-compromise](episodios/2021/124-compromise) | La miseria del término medio | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 125 | [125-feedback](episodios/2021/125-feedback) | Los mercados libres dan la mejor retroalimentación | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 126 | [126-social](episodios/2021/126-social) | Hacer algo social destruye su verdad | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 127 | [127-failure](episodios/2021/127-failure) | Los grupos nunca admiten el fracaso | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 128 | [128-infinite-resources](episodios/2021/128-infinite-resources) | El conocimiento hace infinita la existencia de recursos | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 129 | [129-caveman](episodios/2021/129-caveman) | Para un cavernícola, casi nada es un recurso | 🟣 montaje | ✅ 2026-11-29 | — | — |
+| 130 | [130-infinity-2](episodios/2021/130-infinity-2) | El comienzo del infinito, parte 2 | 🟣 montaje | ✅ 2026-11-29 | — | — |
 
 ## 2020
 

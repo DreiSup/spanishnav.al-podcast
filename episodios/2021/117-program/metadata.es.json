@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "program",
   "titulo_es": "Si no puedes programarlo, no lo has entendido",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Si no puedes programarlo, no lo has entendido",
-    "descripcion": "",
+    "descripcion": "Episodio 117 de la traducción al español del podcast de Naval Ravikant.\nSi no puedes programarlo, no lo has entendido: Los algoritmos evolutivos no producen seres vivos.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=WhGiT18Em68\n▶ Transcripción original en inglés: https://nav.al/program\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/program\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=WhGiT18Em68"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Artefacto del copiado en el inglés (T1 del brief): «evolutionary algorithms%2C,mutation%2C%20recombination%2C%20and%20selection.)» es basura de un enlace de nav.al; se traduce solo algoritmos evolutivos. La cita de Deutsch (If you can't program it, you haven't understood it) va en estilo indirecto, sin comillas, según T7. AGI se escribe inteligencia artificial general, nunca la sigla. Escuchar en el TTS: David Deutsch. Hablante Brett copiado exacto del inglés (el validador avisa de hablante no habitual: es esperado en esta serie). Ningún bloque fuera de rango (ratio 1,07).\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS. En b01 frase 3, la idea de la inteligencia general se queda así: traduce general intelligence, no la sigla AGI."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Artefacto del copiado en el inglés (T1 del brief): «evolutionary algorithms%2C,mutation%2C%20recombination%2C%20and%20selection.)» es basura de un enlace de nav.al; se traduce solo algoritmos evolutivos. La cita de Deutsch (If you can't program it, you haven't understood it) va en estilo indirecto, sin comillas, según T7. AGI se escribe inteligencia artificial general, nunca la sigla. Escuchar en el TTS: David Deutsch. Hablante Brett copiado exacto del inglés (el validador avisa de hablante no habitual: es esperado en esta serie). Ningún bloque fuera de rango (ratio 1,07).\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS. En b01 frase 3, la idea de la inteligencia general se queda así: traduce general intelligence, no la sigla AGI.",
+  "publicacion": {
+    "fecha": "2027-03-01",
+    "audio_url": "https://audio.spanishnav.al/2021/117-program.mp3",
+    "feed_guid": "spanishnav.al/2021/program",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }

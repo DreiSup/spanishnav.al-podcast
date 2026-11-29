@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "einstein",
   "titulo_es": "Un Einstein vale más que una legión de doctores autómatas",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Un Einstein vale más que una legión de doctores autómatas",
-    "descripcion": "",
+    "descripcion": "Episodio 121 de la traducción al español del podcast de Naval Ravikant.\nUn Einstein vale más que una legión de doctores autómatas: La creatividad va de cero a uno, y echarle más gente no va a resolver el problema.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=AWGd42s0Ct4\n▶ Transcripción original en inglés: https://nav.al/einstein\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/einstein\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=AWGd42s0Ct4"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Errata del transcript: en el bloque 1, «bachelor of engineers» se traduce por el sentido, «licenciados en ciencias y en ingeniería» (T1 del brief). La cita «This is what's true. This is the unquestioned correct way…» va en estilo indirecto: Les han enseñado que esto es lo verdadero, y que esta es la forma correcta e incuestionable de pensar en la ciencia. Las cifras van en letra: diez, cincuenta mil, un cien por cien de eficacia, de cero a uno. «Any day» se resuelve con la construcción española «me quedo con los diez sin dudarlo». El título sigue la D11 del brief: Un Einstein vale más que una legión de doctores autómatas. En el texto de Naval, «the legion of drones with PhDs in physics» se traduce «una legión de autómatas con doctorados en física». «Throwing bodies at the problem» se traduce «por mucha gente que le eches al problema», y por coherencia el título de sección dice «echarle más gente» en lugar de «cuerpos». «Think outside of the box» se traduce «salirse del guion», sin el calco de la caja. Nombres que hay que escuchar: Einstein y China. Ratio global 1,07; frase más larga, 34 palabras. El validador da solo el aviso informativo de hablante no habitual para Brett, que es correcto.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). Errata del transcript: en el bloque 1, «bachelor of engineers» se traduce por el sentido, «licenciados en ciencias y en ingeniería» (T1 del brief). La cita «This is what's true. This is the unquestioned correct way…» va en estilo indirecto: Les han enseñado que esto es lo verdadero, y que esta es la forma correcta e incuestionable de pensar en la ciencia. Las cifras van en letra: diez, cincuenta mil, un cien por cien de eficacia, de cero a uno. «Any day» se resuelve con la construcción española «me quedo con los diez sin dudarlo». El título sigue la D11 del brief: Un Einstein vale más que una legión de doctores autómatas. En el texto de Naval, «the legion of drones with PhDs in physics» se traduce «una legión de autómatas con doctorados en física». «Throwing bodies at the problem» se traduce «por mucha gente que le eches al problema», y por coherencia el título de sección dice «echarle más gente» en lugar de «cuerpos». «Think outside of the box» se traduce «salirse del guion», sin el calco de la caja. Nombres que hay que escuchar: Einstein y China. Ratio global 1,07; frase más larga, 34 palabras. El validador da solo el aviso informativo de hablante no habitual para Brett, que es correcto.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.",
+  "publicacion": {
+    "fecha": "2027-03-05",
+    "audio_url": "https://audio.spanishnav.al/2021/121-einstein.mp3",
+    "feed_guid": "spanishnav.al/2021/einstein",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }

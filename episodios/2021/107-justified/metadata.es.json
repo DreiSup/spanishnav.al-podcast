@@ -5,10 +5,10 @@
   "anio": 2021,
   "slug": "justified",
   "titulo_es": "Ninguna verdad puede justificarse",
-  "estado": "tts",
+  "estado": "montaje",
   "youtube": {
     "titulo": "Ninguna verdad puede justificarse",
-    "descripcion": "",
+    "descripcion": "Episodio 107 de la traducción al español del podcast de Naval Ravikant.\nNinguna verdad puede justificarse: El conocimiento no es más que nuestra mejor conjetura del momento.\n\n▶ Episodio original en YouTube: https://www.youtube.com/watch?v=xTmk4n0sbX0\n▶ Transcripción original en inglés: https://nav.al/justified\n▶ Este episodio en español, con su transcripción: https://spanishnav.al/justified\n▶ Canal original de Naval: https://www.youtube.com/@NavalR\n\nTraducción no oficial. Contenido original de Naval Ravikant, publicado en nav.al.\n\nEste podcast se ha traducido al español con inteligencia artificial. Puede haber errores o inconsistencias tanto en la traducción como en la dicción.\nLa transcripción se ha traducido del inglés al español con Claude Opus 5.5 (esfuerzo alto), de Anthropic. La voz en español se ha generado con Qwen3-TTS, un modelo de voz de código abierto fine-tuned con las voces de Naval y de otros participantes.\n\n¿Algún problema o queja? Escríbeme a podcast@spanishnav.al\n\n—\n\nUnofficial Spanish translation of Naval Ravikant's podcast. Original content by Naval Ravikant at nav.al.\nThis podcast has been translated into Spanish using artificial intelligence. There may be errors or inconsistencies in both the translation and the diction.\nThe transcript was translated from English to Spanish with Anthropic's Claude Opus 5.5 (high effort). The Spanish audio was generated with Qwen3-TTS, an open-source voice model fine-tuned on the voices of Naval and other participants.\nIf you run into any problems or have a complaint, reach me at podcast@spanishnav.al",
     "tags": [],
     "url": "",
     "url_original": "https://www.youtube.com/watch?v=xTmk4n0sbX0"
@@ -23,10 +23,17 @@
   "audio_editado_a_mano": false,
   "heredado": null,
   "escucha": {
-    "escuchado": false,
-    "resultado": null,
-    "fecha": null,
-    "feedback": ""
+    "escuchado": true,
+    "resultado": "bueno",
+    "fecha": "2026-11-29",
+    "feedback": "2026-11-29: bueno. Aprobado con el 130, del que es un tramo con los mismos clips (el autor escuchó el 130 entero, 29-nov)"
   },
-  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). 107 Ninguna verdad puede justificarse. Sin notas del editor. Ratio 1,02; ningún bloque fuera de rango; frase más larga de 33 palabras. Aviso informativo del validador por el hablante Brett, que es el correcto según el brief y no se puede quitar. Las comillas simples de ‘knowledge’ y las citas en estilo directo, siete en total, pasan a estilo indirecto. Subtítulo: El conocimiento no es más que nuestra mejor conjetura del momento. Términos: justified true belief es creencia verdadera justificada; guess es conjetura; Bayesian y Bayesianism son bayesiano y bayesianismo; Popperian es popperiano; refutation es refutación. Artefacto del inglés: «The modern incantation of this» es casi seguro una errata por incarnation, y se traduce encarnación. «Wishy-washy» se traduce un poco vago. «A justified true believer» es un juego de palabras que no cuadra en español: se traduce partidario de la creencia verdadera justificada. «It's not that everyone who decides to have a guess stands on equal footing» se traduce por el sentido: no es que la conjetura que se le ocurra a cualquiera valga lo mismo que las demás. Nombres que hay que escuchar en el TTS: Deutsch, Popper, bayesiano y bayesianismo.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS."
+  "notas": "Inglés sacado del Google Doc anual de Drive; cuadra palabra a palabra con el documento. Traducido por el especialista de su grupo y revisado por un revisor independiente (workflow del 4-nov). 107 Ninguna verdad puede justificarse. Sin notas del editor. Ratio 1,02; ningún bloque fuera de rango; frase más larga de 33 palabras. Aviso informativo del validador por el hablante Brett, que es el correcto según el brief y no se puede quitar. Las comillas simples de ‘knowledge’ y las citas en estilo directo, siete en total, pasan a estilo indirecto. Subtítulo: El conocimiento no es más que nuestra mejor conjetura del momento. Términos: justified true belief es creencia verdadera justificada; guess es conjetura; Bayesian y Bayesianism son bayesiano y bayesianismo; Popperian es popperiano; refutation es refutación. Artefacto del inglés: «The modern incantation of this» es casi seguro una errata por incarnation, y se traduce encarnación. «Wishy-washy» se traduce un poco vago. «A justified true believer» es un juego de palabras que no cuadra en español: se traduce partidario de la creencia verdadera justificada. «It's not that everyone who decides to have a guess stands on equal footing» se traduce por el sentido: no es que la conjetura que se le ocurra a cualquiera valga lo mismo que las demás. Nombres que hay que escuchar en el TTS: Deutsch, Popper, bayesiano y bayesianismo.\n\nREVISIÓN CON EL AUTOR (7-nov). Leído entero el inglés de la serie y revisado frase a frase con los términos que decidió el autor el 7-nov (GLOSARIO.md, Brett Hall y David Deutsch). Cero avisos del normalizador. Sin cambios: la traducción es fiel, sin calcos y cumple las reglas del TTS.",
+  "publicacion": {
+    "fecha": "2027-02-19",
+    "audio_url": "https://audio.spanishnav.al/2021/107-justified.mp3",
+    "feed_guid": "spanishnav.al/2021/justified",
+    "audio_bytes": 0,
+    "duracion_s": 0
+  }
 }
