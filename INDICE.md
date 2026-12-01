@@ -2,7 +2,7 @@
 
 <!-- Generado por scripts/indice.py. No editar a mano. -->
 
-**162** episodios · **18** publicados · **130** escuchados por el autor (**0** para revisar) · **0** sin empezar
+**162** episodios · **18** publicados · **132** escuchados por el autor (**0** para revisar) · **0** sin empezar
 
 ## 2026
 
@@ -58,8 +58,8 @@
 
 | # | Episodio | Título en español | Estado | Escuchado | Drive | YouTube |
 |---|---|---|---|---|---|---|
-| 131 | [131-vitalik](episodios/2022/131-vitalik) | Vitalik: Ethereum, parte 1 | 🔵 generando TTS | — | — | — |
-| 132 | [132-vitalik-2](episodios/2022/132-vitalik-2) | Vitalik: Ethereum, parte 2 | 🔵 generando TTS | — | — | — |
+| 131 | [131-vitalik](episodios/2022/131-vitalik) | Vitalik: Ethereum, parte 1 | 🟣 montaje | ✅ 2026-12-01 | — | — |
+| 132 | [132-vitalik-2](episodios/2022/132-vitalik-2) | Vitalik: Ethereum, parte 2 | 🟣 montaje | ✅ 2026-12-01 | — | — |
 
 ## 2021
 
