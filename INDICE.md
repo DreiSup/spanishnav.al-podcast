@@ -2,7 +2,7 @@
 
 <!-- Generado por scripts/indice.py. No editar a mano. -->
 
-**162** episodios · **18** publicados · **132** escuchados por el autor (**0** para revisar) · **0** sin empezar
+**162** episodios · **33** publicados · **132** escuchados por el autor (**0** para revisar) · **0** sin empezar
 
 ## 2026
 
@@ -171,21 +171,21 @@
 | 16 | [016-love-read](episodios/2019/016-love-read) | Lee lo que te encante hasta que te encante leer | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=SmCz8N7xv8I) |
 | 17 | [017-math-logic](episodios/2019/017-math-logic) | Los cimientos son las matemáticas y la lógica | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=65GS4IeQ9U8) |
 | 18 | [018-skill-business](episodios/2019/018-skill-business) | No existe una habilidad que se llame negocios | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=D3O0hSwgx2s) |
-| 19 | [019-accountability-leverage](episodios/2019/019-accountability-leverage) | Asume la responsabilidad para conseguir apalancamiento | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 20 | [020-accountability-equity](episodios/2019/020-accountability-equity) | Asume la responsabilidad para ganarte equity | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 21 | [021-labor-capital](episodios/2019/021-labor-capital) | El trabajo y el capital son apalancamiento antiguo | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 22 | [022-product-media](episodios/2019/022-product-media) | El producto y los medios son apalancamiento nuevo | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 23 | [023-egalitarian-leverage](episodios/2019/023-egalitarian-leverage) | El apalancamiento de producto es igualitario | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 24 | [024-business-models](episodios/2019/024-business-models) | Elige un modelo de negocio con apalancamiento | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 25 | [025-laborer-tech](episodios/2019/025-laborer-tech) | Ejemplo: del obrero al emprendedor | 🟣 montaje | ✅ 2026-11-09 | — | — |
-| 26 | [026-judgment](episodios/2019/026-judgment) | El criterio es la habilidad decisiva | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 27 | [027-hourly-rate](episodios/2019/027-hourly-rate) | Fija una tarifa por hora ambiciosa | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 28 | [028-work-hard](episodios/2019/028-work-hard) | Trabaja todo lo duro que puedas | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 29 | [029-meetings](episodios/2019/029-meetings) | Estate demasiado ocupado para quedar a tomar café | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 30 | [030-redefining](episodios/2019/030-redefining) | Redefine sin parar lo que haces | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 31 | [031-competition-authenticity](episodios/2019/031-competition-authenticity) | Escapa de la competencia siendo auténtico | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 32 | [032-stupid-games](episodios/2019/032-stupid-games) | Juegos estúpidos, premios estúpidos | 🟣 montaje | ✅ 2026-11-12 | — | — |
-| 33 | [033-eventually](episodios/2019/033-eventually) | Al final tendrás lo que te mereces | 🟣 montaje | ✅ 2026-11-12 | — | — |
+| 19 | [019-accountability-leverage](episodios/2019/019-accountability-leverage) | Asume la responsabilidad para conseguir apalancamiento | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=MNkFw98AE9I) |
+| 20 | [020-accountability-equity](episodios/2019/020-accountability-equity) | Asume la responsabilidad para ganarte equity | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=P4lN2dyJCpw) |
+| 21 | [021-labor-capital](episodios/2019/021-labor-capital) | El trabajo y el capital son apalancamiento antiguo | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=5c9W-WA2XCk) |
+| 22 | [022-product-media](episodios/2019/022-product-media) | El producto y los medios son apalancamiento nuevo | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=4uKDD550v7I) |
+| 23 | [023-egalitarian-leverage](episodios/2019/023-egalitarian-leverage) | El apalancamiento de producto es igualitario | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=1yKECHgKtUg) |
+| 24 | [024-business-models](episodios/2019/024-business-models) | Elige un modelo de negocio con apalancamiento | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=ewgT-FPpRoo) |
+| 25 | [025-laborer-tech](episodios/2019/025-laborer-tech) | Ejemplo: del obrero al emprendedor | 🟢 publicado | ✅ 2026-11-09 | — | [▶](https://www.youtube.com/watch?v=IiWxXkV9n04) |
+| 26 | [026-judgment](episodios/2019/026-judgment) | El criterio es la habilidad decisiva | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=iFUHrmhuZyY) |
+| 27 | [027-hourly-rate](episodios/2019/027-hourly-rate) | Fija una tarifa por hora ambiciosa | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=B-H_4Ck9xj4) |
+| 28 | [028-work-hard](episodios/2019/028-work-hard) | Trabaja todo lo duro que puedas | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=54ha5IVevjU) |
+| 29 | [029-meetings](episodios/2019/029-meetings) | Estate demasiado ocupado para quedar a tomar café | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=9dw8Qm_hlKk) |
+| 30 | [030-redefining](episodios/2019/030-redefining) | Redefine sin parar lo que haces | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=xcUjSX_RfYs) |
+| 31 | [031-competition-authenticity](episodios/2019/031-competition-authenticity) | Escapa de la competencia siendo auténtico | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=E0EQr9_PELI) |
+| 32 | [032-stupid-games](episodios/2019/032-stupid-games) | Juegos estúpidos, premios estúpidos | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=a4GkT4XCEpE) |
+| 33 | [033-eventually](episodios/2019/033-eventually) | Al final tendrás lo que te mereces | 🟢 publicado | ✅ 2026-11-12 | — | [▶](https://www.youtube.com/watch?v=3OIiuCNV2zY) |
 | 34 | [034-reject-advice](episodios/2019/034-reject-advice) | Rechaza la mayoría de los consejos | 🟣 montaje | ✅ 2026-11-12 | — | — |
 | 35 | [035-finally-wealthy](episodios/2019/035-finally-wealthy) | Una mente en calma, un cuerpo en forma, una casa llena de amor | 🟣 montaje | ✅ 2026-11-12 | — | — |
 | 36 | [036-rich-quick](episodios/2019/036-rich-quick) | No existen los esquemas para hacerse rico rápido | 🟣 montaje | ✅ 2026-11-12 | — | — |
